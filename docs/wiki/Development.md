@@ -1,7 +1,5 @@
 <!-- cspell:ignore UAMS arprevention phpstan uams -->
 
-Written against v1.0.1.
-
 The theme is developed in [UAMS-Web/brief-arprevention](https://github.com/UAMS-Web/brief-arprevention). Problems are reported as [issues](https://github.com/UAMS-Web/brief-arprevention/issues), and changes arrive through pull requests to `main`, as [`CONTRIBUTING.md`](https://github.com/UAMS-Web/brief-arprevention/blob/main/CONTRIBUTING.md) describes.
 
 ## Local checks

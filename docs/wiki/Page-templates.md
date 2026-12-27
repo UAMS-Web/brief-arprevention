@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 The theme provides two page templates, in [`page-templates/`](https://github.com/UAMS-Web/brief-arprevention/blob/main/page-templates). A page without one uses the Genesis default: the site header, the page title, the content, and the layout chosen for the page or the site.
 
 | | Default | Blocks | Landing |

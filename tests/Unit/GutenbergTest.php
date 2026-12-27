@@ -87,6 +87,15 @@ describe('brief_blocks_body_classes', function (): void {
         expect(brief_blocks_body_classes(['a']))->toBe(['a']);
     });
 
+    it('leaves the classes alone when WordPress lacks a block function', function (string $missing): void {
+        when('is_singular')->justReturn(true);
+        when('has_blocks')->justReturn(false);
+        when('parse_blocks')->justReturn([]);
+        brief_function_exists([$missing => false]);
+
+        expect(brief_blocks_body_classes(['a']))->toBe(['a']);
+    })->with(['has_blocks', 'parse_blocks']);
+
     it('adds has-no-blocks to a post without blocks', function (): void {
         when('is_singular')->justReturn(true);
         when('has_blocks')->justReturn(false);
