@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer -->
 
-Written against v1.0.1.
-
 The theme adds three settings to the Customizer (**Appearance**, **Customize**). Each is stored as a theme modification under the id below, so it belongs to this theme and is kept if another theme is activated and this one comes back. The code is in [`lib/customize.php`](https://github.com/UAMS-Web/brief-arprevention/blob/main/lib/customize.php) and the CSS it produces in [`lib/output.php`](https://github.com/UAMS-Web/brief-arprevention/blob/main/lib/output.php).
 
 | Label | Section | Id | Type | Default | Validation |

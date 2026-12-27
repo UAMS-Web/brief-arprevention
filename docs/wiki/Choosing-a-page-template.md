@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 A page normally shows the site header, its title, the content and the site footer. Two templates change that: choose one under **Template** in the page's settings in the block editor.
 
 ## Steps
