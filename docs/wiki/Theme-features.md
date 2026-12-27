@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer Dashicons -->
 
-Written against v1.0.1.
-
 What the theme registers, and what it changes in Genesis, the block editor, WooCommerce and the WordPress admin. Most of it is set in [`functions.php`](https://github.com/UAMS-Web/brief-arprevention/blob/main/functions.php) and the files under [`config/`](https://github.com/UAMS-Web/brief-arprevention/tree/main/config).
 
 ## Requirements

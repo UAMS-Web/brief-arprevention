@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 - [The theme cannot be activated: The parent theme is missing](#the-theme-cannot-be-activated-the-parent-theme-is-missing)
 - [A Gravity form has no submit button](#a-gravity-form-has-no-submit-button)
 - [An editor cannot find Customize, Widgets or Themes](#an-editor-cannot-find-customize-widgets-or-themes)

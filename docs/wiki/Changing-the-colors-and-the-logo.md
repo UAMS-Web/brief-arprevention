@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer -->
 
-Written against v1.0.1.
-
 The theme has two colors and a logo width, all set in the Customizer by a user who can open it (an administrator; see [Theme features](Theme-features.md#editor-access-to-menus)).
 
 ## Steps

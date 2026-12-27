@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer -->
 
-Written against v1.0.1.
-
 By the end of this page the theme will be active, with Genesis settings, a header menu, a footer menu, a logo and its colors in place.
 
 It assumes the theme and the Genesis parent theme are installed (see [Installation (README)](https://github.com/UAMS-Web/brief-arprevention#readme)), on WordPress with PHP 8.2 or later and Genesis 3.0 or later.
